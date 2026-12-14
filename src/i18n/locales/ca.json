@@ -1,0 +1,58 @@
+{
+  "welcome": {
+    "subtitle": "Mallorca",
+    "description": "Explora Mallorca a través de Street View. Endevina on ets i guanya punts per la precisió. 5 rondes per partida.",
+    "dailyDisclaimer": "Cada dia un nou repte. Torna demà per descobrir un nou recorregut.",
+    "startGame": "Iniciar partida",
+    "loading": "Carregant…",
+    "madeBy": "Fet amb ❤️ des de Palma per"
+  },
+  "summary": {
+    "gameOver": "Repte diari completat",
+    "pts": "pts",
+    "accuracy": "{{pct}}% de precisió",
+    "totalScore": "Puntuació total",
+    "roundBreakdown": "Resultats per ronda",
+    "shareText": "🗺️ #Fita\n{{grid}}\n{{score}} / {{max}} pts · {{pct}}%\n\n{{playUrl}}",
+    "shareX": "X",
+    "shareWhatsapp": "WhatsApp",
+    "shareTelegram": "Telegram"
+  },
+  "hud": {
+    "score": "Puntuació",
+    "subtitle": "· Mallorca"
+  },
+  "minimap": {
+    "expandAriaLabel": "Expandeix el mapa per col·locar la teva suposició",
+    "clickToGuess": "Clica per endevinar",
+    "collapseAriaLabel": "Redueix el mapa",
+    "close": "Tanca",
+    "confirmGuess": "Confirmar →",
+    "placePin": "Col·loca un pin primer",
+    "swapToMap": "Pantalla completa",
+    "swapToStreetView": "Street View"
+  },
+  "result": {
+    "distance": "Distància",
+    "score": "Puntuació",
+    "yourGuess": "La teva suposició",
+    "actualLocation": "Ubicació real",
+    "seeFinalResults": "Veure resultats finals",
+    "nextRound": "Ronda següent →"
+  },
+  "roundCard": {
+    "away": "{{distance}} de distància"
+  },
+  "streetView": {
+    "loading": "Carregant Street View…",
+    "unavailable": "Street View no disponible"
+  },
+  "app": {
+    "apiKeyMissing": "Clau d'API no trobada",
+    "apiKeyInstructions": "Copia <1>.env.example</1> a <3>.env.local</3> i afegeix la teva <5>VITE_GOOGLE_MAPS_API_KEY</5>."
+  },
+  "theme": {
+    "toggleToLight": "Canvia al mode clar",
+    "toggleToDark": "Canvia al mode fosc"
+  }
+}
